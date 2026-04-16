@@ -1,0 +1,69 @@
+body {
+    background-color: whitesmoke;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2 {
+    text-align: center;
+}
+
+nav{
+    background-color: grey;
+    padding:10px;
+    overflow:hidden;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+nav a{
+    float:right;
+    padding:10px;
+    color:white;
+    text-decoration:none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.Quint {
+    width: 700px;
+    display:block;
+    float:left;
+    margin-right: 30px;
+}
+
+h3{
+    font-size:20px;
+}
+
+.BP {
+    font-weight:bold;
+    font-size: 17px;
+    padding: 1px;
+}
+
+.middle {
+    margin-left: 700px;
+}
+
+.YT{
+    clear:left;
+    display:block;
+    float:left;
+    margin-top:10px;
+}
+
+.tableauPlaceholder{
+    margin:0 auto;
+    padding-top:25px;
+}
+
+.Anchor{
+    display:block;
+    text-decoration: underline;
+    color:black;
+    text-align:center;
+}
+
